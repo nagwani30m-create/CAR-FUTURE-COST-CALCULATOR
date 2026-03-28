@@ -1,0 +1,5 @@
+{
+  "name": "Car Future Cost Predictor (India)",
+  "description": "Advanced maintenance cost predictor for used cars in the Indian market using age, mileage, and condition-based risk modeling.",
+  "requestFramePermissions": []
+}
